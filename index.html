@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Happy Birthday Himanshi</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+
+      font-family:'Trebuchet MS', sans-serif;
+
+      min-height:100vh;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      padding:20px;
+
+      overflow:hidden;
+
+      transition:1s ease;
+
+      background:
+      radial-gradient(circle at top left,#f5d0fe,transparent 30%),
+      radial-gradient(circle at bottom right,#c084fc,transparent 30%),
+      linear-gradient(135deg,#ede9fe,#d8b4fe,#c4b5fd);
+
+      color:white;
+
+    }
+
+    /* DIFFERENT PAGE MOODS */
+
+    body.page2{
+
+      background:
+      radial-gradient(circle at top left,#d8b4fe,transparent 30%),
+      radial-gradient(circle at bottom right,#a78bfa,transparent 30%),
+      linear-gradient(135deg,#c4b5fd,#a78bfa,#8b5cf6);
+
+    }
+
+    body.page3{
+
+      background:
+      radial-gradient(circle at top left,#f5d0fe,transparent 30%),
+      radial-gradient(circle at bottom right,#7c3aed,transparent 30%),
+      linear-gradient(135deg,#ddd6fe,#c4b5fd,#8b5cf6);
+
+    }
+
+    body.page4{
+
+      background:
+      radial-gradient(circle at top left,#312e81,transparent 30%),
+      radial-gradient(circle at bottom right,#7c3aed,transparent 30%),
+      linear-gradient(135deg,#1e1b4b,#312e81,#6d28d9);
+
+    }
+
+    body.page5{
+
+      background:
+      linear-gradient(135deg,#f8f1e7,#f5e6cc,#e8d5b5);
+
+    }
+
+    body.page6{
+
+      background:
+      radial-gradient(circle at center,#e9d5ff,transparent 30%),
+      linear-gradient(135deg,#ddd6fe,#c4b5fd,#a78bfa);
+
+    }
+
+    .container{
+
+      width:90%;
+      max-width:850px;
+
+      max-height:90vh;
+
+      overflow-y:auto;
+
+      background:rgba(255,255,255,0.12);
+
+      backdrop-filter:blur(15px);
+
+      border-radius:35px;
+
+      padding:45px;
+
+      text-align:center;
+
+      box-shadow:0 0 40px rgba(0,0,0,0.15);
+
+      animation:fadeIn 1s ease;
+
+    }
+
+    h1{
+
+      font-size:50px;
+
+      margin-bottom:20px;
+
+      color:white;
+
+    }
+
+    p{
+
+      font-size:21px;
+
+      line-height:1.8;
+
+      margin-top:20px;
+
+      color:white;
+
+    }
+
+    button{
+
+      margin-top:35px;
+
+      padding:15px 35px;
+
+      border:none;
+
+      border-radius:40px;
+
+      background:white;
+
+      color:#7c3aed;
+
+      font-size:18px;
+
+      cursor:pointer;
+
+      transition:0.3s;
+
+      box-shadow:0 0 15px rgba(255,255,255,0.3);
+
+    }
+
+    button:hover{
+
+      transform:scale(1.05);
+
+    }
+
+    img{
+
+      width:280px;
+
+      max-width:100%;
+
+      border-radius:25px;
+
+      margin-top:25px;
+
+      box-shadow:0 0 25px rgba(255,255,255,0.4);
+
+    }
+
+    video{
+
+      width:100%;
+
+      height:auto;
+
+      margin-top:25px;
+
+      border-radius:25px;
+
+      background:black;
+
+    }
+
+    .hidden{
+
+      display:none;
+
+    }
+
+    /* LETTER STYLE */
+
+    .letter{
+
+      background:#fff8ea;
+
+      color:#5b4636;
+
+      padding:40px;
+
+      border-radius:20px;
+
+      margin-top:20px;
+
+      text-align:left;
+
+      box-shadow:0 0 20px rgba(0,0,0,0.1);
+
+      font-family:cursive;
+
+    }
+
+    .letter p{
+
+      color:#5b4636;
+
+      font-size:22px;
+
+    }
+
+    @keyframes fadeIn{
+
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+
+    }
+
+    /* MOBILE */
+
+    @media(max-width:768px){
+
+      h1{
+        font-size:34px;
+      }
+
+      p{
+        font-size:18px;
+      }
+
+      .container{
+        padding:30px;
+      }
+
+      .letter p{
+        font-size:19px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- LOADING PAGE -->
+
+    <div id="loadingPage">
+
+      <h1>✨ Assembling the birthday magic... ✨</h1>
+
+    </div>
+
+    <!-- PAGE 1 -->
+
+    <div id="page1" class="hidden">
+
+      <h1>🎂 Happy Birthday Himanshi 🎂</h1>
+
+      <p>
+        A tiny little surprise made specially for you 💜
+      </p>
+
+      <button onclick="nextPage1()">
+        Open Surprise ✨
+      </button>
+
+    </div>
+
+    <!-- PAGE 2 -->
+
+    <div id="page2" class="hidden">
+
+      <h1>💜 Dear Himanshi 💜</h1>
+
+      <p>
+        No matter how far we are,
+        you will always be one of my favourite people 🌸
+      </p>
+
+      <p>
+        Wishing you the happiest birthday dear 🥹✨
+      </p>
+
+      <p>
+        May god bless you dear, wishing you the happiest birthday ever
+        Lots of love and happiness to you dear 🥰
+      </p>
+
+      <p>
+         I know life feels uncertain sometimes...
+        but somehow I still believe
+        you will achieve everything you dream of 💫
+      </p>
+
+      <button onclick="nextPage2()">
+        Continue 💫
+      </button>
+
+    </div>
+
+    <!-- PAGE 3 -->
+
+    <div id="page3" class="hidden">
+
+      <h1> Look who it is 🎉 </h1>
+      <p>
+        People says that some moments are too speical to forget
+        but I will say it is people that are the reason for that 
+        and believe me ....
+        you are one of those speical people 🥹💜✨
+      </p>
+
+      <img src="photo1.jpeg" alt="photo">
+
+      <button onclick="nextPage3()">
+        One More Thing ✨
+      </button>
+
+    </div>
+
+    <!-- PAGE 4 -->
+
+    <div id="page4" class="hidden">
+
+      <h1>🎥 For You 🎥</h1>
+
+      <p>
+        I wanted you to smile while watching this 🤍
+      </p>
+
+      <video controls>
+
+        <source src="video.mp4" type="video/mp4">
+
+      </video>
+
+      <button onclick="nextPage4()">
+        Continue ✨
+      </button>
+
+    </div>
+
+    <!-- LETTER PAGE -->
+
+    <div id="page5" class="hidden">
+
+      <h1 style="color:#5b4636;">✉️ A Small Letter ✉️</h1>
+
+      <div class="letter">
+
+        <p>
+          Dear Himanshi,
+        </p>
+        <p> 
+            I remember you saying that birthday doesn't 
+            make you feel that excited now but in reality I know that the  little
+            girl who want her birthday to feel special is 
+            always there...and you know what...I want her to be 
+            always there because at last that little girl is you dear🤗
+        </p>
+        <p>
+            No matter what others say about you...no matter how hard
+            it gets ...I know you will be able to overcome it ..
+            Be your own person ...It is only one life we have ..
+            Do whatever makes you happy ...but take care of yourself😆😉😊
+        </p>
+
+        <p>
+          I honestly didn’t know what gift to give...
+          I thought a lot and yeah you know what ...there was some ideas 
+          but i ended up making this I don't know how much you will like 
+          it though but still I wanted you to feel special 
+        </p>
+
+        <p>
+          so I made this 💜
+        </p>
+
+        <p>
+          Thank you for all the memories,
+          the laughs,
+          the gossips,
+          and for simply being you ✨
+        </p>
+
+        <p>
+          No matter where life goes...
+          I’ll always wish the best for you 🌸
+          and I always say I am here.... I know I say this everytime 
+          and I know you know that...
+          but still I want you to know 
+          no matter what happens..
+        </p>
+        <p>
+            I am always here💕 
+        </p>
+
+      </div>
+
+      <button onclick="nextPage5()">
+        one last thing...
+      </button>
+
+    </div>
+
+    <!-- FINAL PAGE -->
+
+    <div id="page6" class="hidden">
+
+      <h1>💜</h1>
+
+      <p>
+        thank you for existing 💜
+      </p>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    setTimeout(() => {
+
+      document
+      .getElementById("loadingPage")
+      .classList.add("hidden");
+
+      document
+      .getElementById("page1")
+      .classList.remove("hidden");
+
+    },2500);
+
+    function nextPage1(){
+
+      document.body.className="page2";
+
+      document
+      .getElementById("page1")
+      .classList.add("hidden");
+
+      document
+      .getElementById("page2")
+      .classList.remove("hidden");
+
+    }
+
+    function nextPage2(){
+
+      document.body.className="page3";
+
+      document
+      .getElementById("page2")
+      .classList.add("hidden");
+
+      document
+      .getElementById("page3")
+      .classList.remove("hidden");
+
+    }
+
+    function nextPage3(){
+
+      document.body.className="page4";
+
+      document
+      .getElementById("page3")
+      .classList.add("hidden");
+
+      document
+      .getElementById("page4")
+      .classList.remove("hidden");
+
+    }
+
+    function nextPage4(){
+
+      document.body.className="page5";
+
+      document
+      .getElementById("page4")
+      .classList.add("hidden");
+
+      document
+      .getElementById("page5")
+      .classList.remove("hidden");
+
+    }
+
+    function nextPage5(){
+
+      document.body.className="page6";
+
+      document
+      .getElementById("page5")
+      .classList.add("hidden");
+
+      document
+      .getElementById("page6")
+      .classList.remove("hidden");
+
+    }
+
+  </script>
+
+</body>
+
+</html>
